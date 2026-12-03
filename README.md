@@ -28,3 +28,5 @@ npm run dev
 npm run build
 npm run build:pages
 ```
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
